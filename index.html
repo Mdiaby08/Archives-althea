@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Les Archives d'Althéa</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<button id="back-to-top"
+        type="button"
+        aria-label="Retour en haut">
+    ↑
+</button>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="#accueil" class="logo">✦ Althéa</a>
+
+        <nav class="navigation">
+            <a href="#accueil">Accueil</a>
+            <a href="#personnages">Personnages</a>
+            <a href="#civilisations">Civilisations</a>
+            <a href="#cosmologie">Cosmologie</a>
+            <a href="#bestiaire">Bestiaire</a>
+            <a href="#chronologie">Chronologie</a>
+            <a href="#religion">Religion</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Accueil -->
+        <section id="accueil" class="hero">
+            <p class="subtitle">L'EMPIRE DES CENDRES</p>
+
+            <h1>Les Archives d'Althéa</h1>
+
+            <p class="devise">
+                La mémoire des mondes, au-delà des âges.
+            </p>
+
+            <p>
+                Explorez une galaxie où les dieux côtoient
+                les mortels, où la magie rencontre la
+                technologie et où les légendes dissimulent
+                des vérités oubliées.
+            </p>
+
+            <a href="#personnages" class="button">
+                Explorer les archives
+            </a>
+        </section>
+
+        <!-- Recherche -->
+        <section class="search-section">
+            <label for="search">Rechercher dans les archives</label>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Un personnage, un peuple, une créature..."
+            >
+
+            <div class="search-tools">
+
+                <select id="category-filter"
+                        aria-label="Catégorie de recherche">
+
+                    <option value="all">Toutes les catégories</option>
+                    <option value="personnages">Personnages</option>
+                    <option value="civilisations">Civilisations</option>
+                    <option value="cosmologie">Cosmologie</option>
+                    <option value="bestiaire">Bestiaire</option>
+                    <option value="chronologie">Chronologie</option>
+                    <option value="religion">Religions</option>
+
+                </select>
+
+                <button id="clear-search" type="button">
+                    Effacer
+                </button>
+
+            </div>
+
+            <p id="archives-count"></p>
+
+            <div id="search-results" aria-live="polite"></div>
+        </section>
+
+        <!-- Personnages -->
+        <section id="personnages" class="section">
+            <h2>Personnages</h2>
+            <p>Les figures qui façonnent le destin des mondes.</p>
+
+            <div id="personnages-list" class="cards"></div>
+        </section>
+
+        <!-- Civilisations -->
+        <section id="civilisations" class="section">
+            <h2>Civilisations</h2>
+            <p>Les peuples, royaumes et empires de la galaxie.</p>
+
+            <div id="civilisations-list" class="cards"></div>
+        </section>
+
+        <!-- Cosmologie -->
+        <section id="cosmologie" class="section">
+            <h2>Cosmologie</h2>
+            <p>Les origines de l'univers et la hiérarchie divine.</p>
+
+            <div id="cosmologie-list" class="cards"></div>
+        </section>
+
+        <!-- Bestiaire -->
+        <section id="bestiaire" class="section">
+            <h2>Bestiaire</h2>
+            <p>Les merveilles vivantes des mondes connus.</p>
+
+            <div id="bestiaire-list" class="cards"></div>
+        </section>
+
+        <!-- Chronologie -->
+        <section id="chronologie" class="section">
+            <h2>Chronologie</h2>
+            <p>Des premiers dieux à l'Empire d'Althéa.</p>
+
+            <div id="chronologie-list"></div>
+        </section>
+
+        <!-- Religion -->
+        <section id="religion" class="section">
+            <h2>Religions et croyances</h2>
+            <p>Les mythes, les cultes et les Sept Cieux.</p>
+
+            <div id="religion-list" class="cards"></div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+<footer>
+    <p>Les Archives d'Althéa — Version 1.0 · Édition publique</p>
+
+    <p>Un univers original créé par Massiré Diaby.</p>
+
+    <button id="export-data" type="button">
+        Exporter les archives
+    </button>
+</footer>
+
+</body>
+</html>
